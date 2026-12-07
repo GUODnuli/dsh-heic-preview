@@ -1,0 +1,80 @@
+{
+  "name": "dsh-heic-preview",
+  "version": "0.1.0",
+  "description": "HEIC/HEIF photo support for DeepSeek Harness: drag & drop or paste photos directly from macOS Photos/Finder into the chat composer with instant JPEG thumbnail previews, plus zoomable right-sidebar preview.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./heic-core": "./lib/heic-core.mjs",
+    "./transcoder": "./lib/transcoder.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "scripts",
+    "test",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "check": "node scripts/build-client.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "heic",
+    "heif",
+    "image-preview",
+    "macos-photos",
+    "better-sidebar",
+    "document-preview"
+  ],
+  "author": "GUODnuli",
+  "license": "MIT",
+  "homepage": "https://github.com/GUODnuli/dsh-heic-preview#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GUODnuli/dsh-heic-preview.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GUODnuli/dsh-heic-preview/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.1 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.5"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="6" y="10" width="52" height="44" rx="10" stroke="#4C8DFF" stroke-width="4"/>
+  <circle cx="22" cy="25" r="5" fill="#4C8DFF"/>
+  <path d="M10 46L23 33C24.5 31.5 27 31.5 28.5 33L38 42.5L44 36.5C45.5 35 48 35 49.5 36.5L56 43" stroke="#4C8DFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="34" y="14" width="20" height="12" rx="4" fill="#4C8DFF"/>
+  <text x="44" y="23" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700">HEIC</text>
+</svg>
